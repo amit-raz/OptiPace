@@ -103,15 +103,15 @@ public class LoginActivity extends AppCompatActivity {
                     }
 
                     Toast.makeText(LoginActivity.this, "Login Successful!", Toast.LENGTH_SHORT).show();
+
+                    // מעבר למסך הראשי - מתבצע רק כאשר הפרטים נכונים!
+                    Intent intent = new Intent(LoginActivity.this, MainActivity.class);
+                    startActivity(intent);
+                    finish();
                 } else {
                     Toast.makeText(LoginActivity.this, "Invalid username or password", Toast.LENGTH_SHORT).show();
                 }
-                // מעבר למסך הראשי
-                Intent intent = new Intent(LoginActivity.this, MainActivity.class);
-                startActivity(intent);
-                finish(); // סוגר את מסך ההתחברות כדי שלחיצה על "חזור" לא תחזיר אליו
             }
-
         });
 
         tvSignUp.setOnClickListener(new View.OnClickListener() {
