@@ -3,7 +3,7 @@ package com.example.fitnessappv2.model;
 import java.util.Arrays;
 import java.util.List;
 public class Workout {
-    private static final List<String> VALID_CATEGORIES = Arrays.asList("Strength", "Cardio", "Flexibility", "Yoga");
+    private static final List<String> VALID_CATEGORIES = Arrays.asList("Strength", "Cardio", "Flexibility", "Yoga", "Calisthenics", "CrossFit");
 
     private String name;
     private String category;
