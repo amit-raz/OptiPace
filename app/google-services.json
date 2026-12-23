@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "158840793155",
+    "firebase_url": "https://optipace-7565c-default-rtdb.firebaseio.com",
+    "project_id": "optipace-7565c",
+    "storage_bucket": "optipace-7565c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158840793155:android:cf99758c9918eb86014cf6",
+        "android_client_info": {
+          "package_name": "com.example.fitnessappv2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ-GiYYDIOYOiSVxHRQTQCtwBpUW_hCpE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

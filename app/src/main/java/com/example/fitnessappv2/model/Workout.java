@@ -19,6 +19,14 @@ public class Workout {
         this.isCompleted = isCompleted;
     }
 
+    public Workout(){
+        setName(name);
+        setCategory(category);
+        setDifficulty(difficulty);
+        setDuration(duration);
+        this.isCompleted = isCompleted;
+    }
+
     public String getName() {
         return name;
     }
